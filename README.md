@@ -105,4 +105,3 @@ else:
 print("\nThank you for using DNA Analyzer!")
 print("=" * 45)
      
-Ye code hai mera
