@@ -72,37 +72,35 @@ else:
     for base in dna:
         if base == "A":
             complement += "T"
-        elif base == "T":
-            complement += "A"
-        elif base == "G":
-            complement += "C"
-        elif base == "C":
-            complement += "G"
-
-    print("\nComplementary DNA:", complement)
-
-    # Step 9: Find reverse complement
-    reverse_complement = complement[::-1]
-
-    print("Reverse Complement:", reverse_complement)
-
-    # Step 10: Divide DNA into codons
-    codons = []
-
-    for i in range(0, length, 3):
-        codon = dna[i:i+3]
-        codons.append(codon)
-
-    print("\nDNA Codons:")
-    print(" - ".join(codons))
-
-    # Step 11: Final result
-    print("\n----- FINAL RESULT -----")
-    print("DNA analysis completed successfully!")
-    print("Total Nucleotides:", length)
-    print("GC Percentage:", round(gc_content, 2), "%")
-
-print("\nThank you for using DNA Analyzer!")
-print("=" * 45)
-     
-Ye code hai mera
+                            elif base == "T":
+                                complement += "A"
+                            elif base == "G":
+                                complement += "C"
+                            elif base == "C":
+                                complement += "G"
+                    
+                        print("\nComplementary DNA:", complement)
+                    
+                        # Step 9: Find reverse complement
+                        reverse_complement = complement[::-1]
+                    
+                        print("Reverse Complement:", reverse_complement)
+                    
+                        # Step 10: Divide DNA into codons
+                        codons = []
+                    
+                        for i in range(0, length, 3):
+                            codon = dna[i:i+3]
+                            codons.append(code
+                        print("\nDNA Codons:")
+                        print(" - ".join(codons))
+                    
+                        # Step 11: Final result
+                        print("\n----- FINAL RESULT -----")
+                        print("DNA analysis completed successfully!")
+                        print("Total Nucleotides:", length)
+                    print("GC Percentage:", round(gc_content, 2), "%")
+                    
+                    print("\nThank you for using DNA Analyzer!")
+                    print("=" * 45)
+    
